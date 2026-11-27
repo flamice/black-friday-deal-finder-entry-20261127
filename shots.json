@@ -1,0 +1,34 @@
+[
+  {
+    "file": "01-cover.png",
+    "path": "/",
+    "viewport": {
+      "width": 1280,
+      "height": 875
+    }
+  },
+  {
+    "file": "02-filtered.png",
+    "path": "/?search=wireless&category=Audio&store=Amazon&discount=20&sort=price",
+    "viewport": {
+      "width": 1280,
+      "height": 675
+    }
+  },
+  {
+    "file": "03-detail.png",
+    "path": "/#/deal/apple-airpods-pro-3",
+    "viewport": {
+      "width": 1000,
+      "height": 665
+    }
+  },
+  {
+    "file": "04-phone.png",
+    "path": "/",
+    "viewport": {
+      "width": 390,
+      "height": 844
+    }
+  }
+]

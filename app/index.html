@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Compare 30 checked Black Friday tech deals and see the evidence behind each price.">
+  <title>Pricecut — Black Friday deal finder</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff743f'/%3E%3Cpath d='M18 4 8 18h7l-1 10 10-14h-7z' fill='%231b1916'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="deals.js"></script>
+  <script defer src="finder.js"></script>
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="brand" href="index.html" aria-label="Pricecut home"><span class="mark" aria-hidden="true">ϟ</span> pricecut<span class="brand-dot">.</span></a>
+      <div class="edition"><span>BLACK FRIDAY / CYBER MONDAY</span><span class="stamp"><i></i> 30 deals <b>·</b> Checked Nov 27, 2026</span></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <div id="browse">
+      <section class="hero" aria-labelledby="headline">
+        <div class="intro">
+          <p class="eyebrow"><span></span> THE BLACK FRIDAY TECH EDIT</p>
+          <h1 id="headline">Find the real deal<span>.</span></h1>
+          <p>Compare sale prices and see what makes each deal worth a look.</p>
+        </div>
+        <svg class="hero-art" viewBox="0 0 370 225" aria-hidden="true">
+          <defs>
+            <pattern id="grid" width="15" height="15" patternUnits="userSpaceOnUse"><path d="M15 0H0V15" fill="none" stroke="#746252" stroke-opacity=".34"/></pattern>
+          </defs>
+          <path d="M0 0h370v225H0z" fill="url(#grid)"/>
+          <path d="M23 173 170 26m-94 191L265 28m-46 176L363 60" stroke="#715243" fill="none"/>
+          <g transform="translate(79 31) rotate(10 110 78)">
+            <path d="M0 13Q0 0 13 0h162l48 41v70l-48 42H13q-13 0-13-13Z" fill="#0d0c0b" transform="translate(8 8)"/>
+            <path d="M0 13Q0 0 13 0h162l48 41v70l-48 42H13q-13 0-13-13Z" fill="#ff7948"/>
+            <path d="M17 15h151l39 34v56l-39 33H17Z" stroke="#231b15" fill="none" stroke-dasharray="4 4"/>
+            <circle cx="191" cy="76" r="9" fill="#191613"/>
+            <path d="m59 103 57-55" stroke="#211811" stroke-width="12" stroke-linecap="round"/>
+            <circle cx="62" cy="56" r="11" fill="none" stroke="#211811" stroke-width="8"/>
+            <circle cx="113" cy="96" r="11" fill="none" stroke="#211811" stroke-width="8"/>
+          </g>
+          <path d="M282 110c59 30 65-63 32-83" fill="none" stroke="#ffbe9f" stroke-width="2"/>
+          <path d="M51 54v22m-11-11h22m260 91v26m-13-13h26M41 149v12m-6-6h12" stroke="#ffbe9f" stroke-width="2"/>
+        </svg>
+      </section>
+      <form id="filters" aria-label="Filter deals">
+        <label class="search">Search products
+          <span class="search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6"/><path d="m15 15 5 5"/></svg>
+            <input id="search" type="search" placeholder="Try AirPods, OLED or Nintendo">
+          </span>
+        </label>
+        <label>Category<select id="category"><option value="">Any category</option></select></label>
+        <label>Store<select id="store"><option value="">All stores</option></select></label>
+        <label>Min. discount<select id="discount"><option value="">Any amount</option><option value="10">10% or more</option><option value="20">20% or more</option><option value="30">30% or more</option><option value="40">40% or more</option><option value="50">50% or more</option></select></label>
+      </form>
+      <section class="results" aria-labelledby="results-title">
+        <div class="results-bar">
+          <div class="results-heading"><h2 id="results-title">The deals</h2><span id="count" role="status"></span></div>
+          <div class="results-tools"><button id="reset" type="button" hidden>Clear filters</button><label for="sort"><span>Sort by</span><select id="sort"><option value="discount">Biggest discount</option><option value="price">Lowest price</option><option value="signal">Signal strength</option></select></label></div>
+        </div>
+        <div id="cards" class="cards"></div>
+        <div id="empty" class="empty" hidden><h3>No matching deals</h3><p>Try another search or clear your filters.</p><button class="button" id="empty-reset" type="button">Clear filters</button></div>
+      </section>
+    </div>
+    <section id="detail" hidden aria-labelledby="detail-title"></section>
+    <noscript><p class="empty">Turn on JavaScript to browse and filter the deals.</p></noscript>
+  </main>
+  <footer class="wrap footer" id="method">
+    <div><strong>How prices were checked</strong><p>U.S. prices were read on November 27, 2026 from <a href="https://www.techspot.com/news/114707-best-black-friday-2026-deals-tech-pc-hardware.html">TechSpot’s Black Friday roundup</a>, which names each retailer. The notes cite extra reporting where applicable, including Mashable and Wirecutter via Eastern Herald and BeeBulletin. Usual prices are the roundup’s reference prices. Prices and availability can change.</p></div>
+    <div><strong>What the badges mean</strong><p><b>Record low</b> is a reported lowest price. <b>Strong price</b> marks a meaningful cut. <b>Routine sale</b> marks a smaller or familiar discount.</p></div>
+  </footer>
+</body>
+</html>

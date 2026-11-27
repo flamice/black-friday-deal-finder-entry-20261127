@@ -1,0 +1,38 @@
+const checkedDate = "2026-11-27";
+const priceSource = "TechSpot’s Black Friday roundup";
+
+const deals = [
+  ["apple-macbook-air-13-inch-m5-16gb-ram-512gb-ssd", "Apple MacBook Air 13-inch M5 (16GB RAM, 512GB SSD)", "Amazon", 999, 1299, "Laptops", "Strong price", "$50 under Best Buy's $1,049; TechSpot Product Finder 88", "https://www.amazon.com/Apple-2026-MacBook-13-inch-Laptop/dp/B0GR1JTFP8/"],
+  ["dell-xps-13-core-5-320-8gb-256gb", "Dell XPS 13 (Core 5 320, 8GB, 256GB)", "Dell", 549, 750, "Laptops", "Strong price", "27% off Dell's list", "https://www.dell.com/en-us/shop/laptop-computers/spd/xps13dx13260"],
+  ["hp-omnibook-5-14-inch-2k-oled-touch-core-5-320-8gb-256gb", "HP OmniBook 5 14-inch 2K OLED Touch (Core 5 320, 8GB, 256GB)", "Best Buy", 449, 800, "Laptops", "Strong price", "44% off; OLED panel at a budget price", "https://www.bestbuy.com/product/hp-omnibook-5-14-2k-oled-touchscreen-laptop-intel-core-5-series-3-2026-8gb-memory-256gb-storage-starlit-blue/J3KSW748W6/sku/6690110"],
+  ["microsoft-surface-laptop-7-snapdragon-x-elite-256gb", "Microsoft Surface Laptop 7 (Snapdragon X Elite, 256GB)", "Amazon", 899, 1370, "Laptops", "Strong price", "34% off list", "https://www.amazon.com/Microsoft-Surface-Touchscreen-Snapdragon-Sapphire/dp/B0F569KLP8"],
+  ["apple-airpods-pro-3", "Apple AirPods Pro 3", "Amazon", 149, 250, "Audio", "Record low", "Mashable: record low by $20; 9to5Toys: Amazon's lowest price ever", "https://www.amazon.com/Apple-Cancellation-Translation-Headphones-High-Fidelity/dp/B0FQFB8FMG/"],
+  ["sony-wh-1000xm6-wireless-headphones", "Sony WH-1000XM6 Wireless Headphones", "Amazon", 348, 460, "Audio", "Strong price", "TechSpot Product Finder 93", "https://www.amazon.com/Sony-WH-1000XM6-Headphones-Microphones-Studio-Quality/dp/B0G6J3SV7P/"],
+  ["sony-wh-1000xm4c-wireless-headphones", "Sony WH-1000XM4C Wireless Headphones", "Amazon", 188, 300, "Audio", "Strong price", "37% off; Product Finder 94", "https://www.amazon.com/Sony-WH-1000XM4C-Cancelling-Lightweight-Comfortable/dp/B0HFB8N519"],
+  ["bose-soundlink-max-bluetooth-speaker", "Bose SoundLink Max Bluetooth Speaker", "Amazon", 279, 399, "Audio", "Strong price", "30% off list", "https://www.amazon.com/Bose-SoundLink-Portable-Waterproof-Bluetooth/dp/B0CVL1K7DX"],
+  ["sennheiser-momentum-4-wireless-headphones", "Sennheiser Momentum 4 Wireless Headphones", "Amazon", 189, 299, "Audio", "Strong price", "37% off list", "https://www.amazon.com/gp/product/B0B6GHW1SX"],
+  ["apple-airpods-max-2", "Apple AirPods Max 2", "Amazon", 419, 549, "Audio", "Strong price", "24% off list", "https://www.amazon.com/dp/B0GSS4SGZR/"],
+  ["nintendo-switch-2", "Nintendo Switch 2", "Woot", 469, 500, "Gaming", "Routine sale", "Only 6% off; Nintendo rarely discounts the console itself", "https://electronics.woot.com/offers/new-nintendo-switch-2-system"],
+  ["nintendo-switch-2-mario-kart-world-bundle", "Nintendo Switch 2 + Mario Kart World Bundle", "Best Buy", 499, 550, "Gaming", "Routine sale", "9% off; the only Switch 2 discount Nintendo offers this year", "https://www.bestbuy.com/product/switch-2-mario-kart-world-bundle/J7GSL57WWG/sku/6689812"],
+  ["logitech-g923-trueforce-racing-wheel-pedals", "Logitech G923 TrueForce Racing Wheel & Pedals", "Amazon", 249, 350, "Gaming", "Strong price", "29% off list", "https://www.amazon.com/Logitech-Racing-Wheel-Pedals-Playstation-PC/dp/B07PFB72NL"],
+  ["alienware-aw3426dw-34-inch-qd-oled-monitor", "Alienware AW3426DW 34-inch QD-OLED Monitor", "Dell", 649, 800, "Monitors", "Strong price", "19% off; Product Finder 87", "https://www.dell.com/en-us/shop/monitors/apd/alienware-34-280hz-qd-oled-gaming-monitor-aw3426dw/aw3426dw/-"],
+  ["samsung-odyssey-oled-g9-49-inch-curved-monitor", "Samsung Odyssey OLED G9 49-inch Curved Monitor", "Amazon", 854, 1300, "Monitors", "Strong price", "34% off; Product Finder 90", "https://www.amazon.com/samsung-oled-displayhdr-freesync-adjustable-ls49cg932snxza/dp/B0CDQMQQS2"],
+  ["asus-rog-xg27aqdmgr-27-inch-oled-gaming-monitor", "Asus ROG XG27AQDMGR 27-inch OLED Gaming Monitor", "Amazon", 379, 600, "Monitors", "Strong price", "37% off list", "https://www.amazon.com/ASUS-Strix-Gaming-Monitor-XG27AQDMGR/dp/B0FWHPY1GJ/"],
+  ["samsung-galaxy-s26-ultra-256gb-unlocked", "Samsung Galaxy S26 Ultra 256GB Unlocked", "Amazon", 1049, 1400, "Phones", "Strong price", "25% off list", "https://www.amazon.com/dp/B0G4SWDH8P/"],
+  ["apple-ipad-mini-8th-gen-128gb-wi-fi", "Apple iPad Mini 8th Gen 128GB Wi-Fi", "Amazon", 599, 700, "Tablets", "Routine sale", "14% off; Apple tablets see this level often", "https://www.amazon.com/dp/B0HPC1JLCQ/"],
+  ["apple-ipad-air-11-inch-m4-wi-fi", "Apple iPad Air 11-inch M4 Wi-Fi", "Amazon", 649, 749, "Tablets", "Routine sale", "13% off list", "https://www.amazon.com/dp/B0GQVBJT4J"],
+  ["amd-ryzen-7-9850x3d-processor", "AMD Ryzen 7 9850X3D Processor", "Amazon", 399, 499, "PC Parts", "Strong price", "20% off; Product Finder 85", "https://www.amazon.com/AMD-RyzenTM-9850X3D-Desktop-Processor/dp/B0G8JMLXNQ"],
+  ["amd-ryzen-5-5600x-processor", "AMD Ryzen 5 5600X Processor", "Amazon", 127, 171, "PC Parts", "Strong price", "26% off list", "https://www.amazon.com/AMD-Ryzen-5600X-12-Thread-Processor/dp/B08166SLDF"],
+  ["intel-core-i9-12900kf-processor", "Intel Core i9-12900KF Processor", "Amazon", 245, 331, "PC Parts", "Strong price", "26% off list", "https://www.amazon.com/Intel-i9-12900KF-Desktop-Processor-Unlocked/dp/B09FWYK5M9"],
+  ["samsung-t9-2tb-portable-ssd", "Samsung T9 2TB Portable SSD", "Amazon", 349, 499, "PC Parts", "Strong price", "30% off list", "https://www.amazon.com/dp/B0CHFS9K14"],
+  ["amazon-fire-tv-stick-4k", "Amazon Fire TV Stick 4K", "Amazon", 19, 60, "Smart Home", "Strong price", "68% off; Amazon's own doorbuster pricing", "https://www.amazon.com/dp/B0G4XRP464"],
+  ["sonos-arc-ultra-soundbar", "Sonos Arc Ultra Soundbar", "Amazon", 849, 1100, "Smart Home", "Strong price", "23% off; Product Finder 91", "https://www.amazon.com/dp/B0DFK28LBB/"],
+  ["apple-watch-series-12-42mm-gps", "Apple Watch Series 12 (42mm GPS)", "Amazon", 299, 400, "Wearables", "Record low", "Mashable: record low; every Watch model at a record low this sale", "https://www.amazon.com/Apple-Watch-Smartwatch-Light-Aluminum/dp/B0HJ9ZXCSD/"],
+  ["samsung-galaxy-watch-8", "Samsung Galaxy Watch 8", "Amazon", 199, 350, "Wearables", "Strong price", "43% off list", "https://www.amazon.com/Samsung-Bluetooth-Smartwatch-Coaching-Tracking-dp-B0F7QD4HSD/dp/B0F7QD4HSD"],
+  ["keychron-k2-75-wireless-mechanical-keyboard", "Keychron K2 75% Wireless Mechanical Keyboard", "Amazon", 51, 80, "Peripherals", "Strong price", "36% off list", "https://www.amazon.com/Keychron-Bluetooth-Wireless-Mechanical-Tenkeyless-Keyboard/dp/B07QBPDWLS"],
+  ["logitech-mx-master-3s-wireless-mouse", "Logitech MX Master 3S Wireless Mouse", "Best Buy", 75, 99, "Peripherals", "Strong price", "24% off list", "https://www.bestbuy.com/product/logitech-mx-master-3s-bluetooth-edition-performance-wireless-optical-mouse-with-ultra-fast-scrolling-and-quiet-clicks-wireless-black/J7H7ZYG559"],
+  ["dji-osmo-action-4-essential-combo", "DJI Osmo Action 4 Essential Combo", "Amazon", 169, 240, "Cameras", "Strong price", "30% off list", "https://www.amazon.com/DJI-Essential-Waterproof-Performance-Long-Lasting/dp/B0DS2B3P2B/"],
+].map(([id, product, store, sale, usual, category, signal, evidence, url]) => ({
+  id, product, store, sale, usual, category, signal, evidence, url,
+  discount: Math.round((1 - sale / usual) * 100),
+}));
